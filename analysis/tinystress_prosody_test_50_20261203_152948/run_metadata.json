@@ -1,0 +1,15 @@
+{
+  "dataset_dir": "/home/jenil/lma/sal/datasets/TinyStress-15K",
+  "split": "test",
+  "requested_utterances": 50,
+  "processed_utterances": 50,
+  "skipped_rows": 0,
+  "timestamp_mismatch_rows": 0,
+  "audio_error_rows": 0,
+  "word_tokens": 539,
+  "emphasized_tokens": 65,
+  "seed": 42,
+  "bootstrap_replicates": 1000,
+  "duration_definition": "word_start_i to word_start_(i+1), or audio end for last word; interval proxy, not true word duration",
+  "output_dir": "/home/jenil/lma/sal/analysis/tinystress_prosody_test_50_20261203_152948"
+}

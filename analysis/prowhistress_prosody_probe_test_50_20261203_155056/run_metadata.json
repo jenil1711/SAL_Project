@@ -1,0 +1,32 @@
+{
+  "args": {
+    "base": "/home/jenil/lma/sal",
+    "repo": "/home/jenil/lma/sal/ProWhistress-baseline/ProWhistress-en",
+    "dataset_dir": "/home/jenil/lma/sal/datasets/TinyStress-15K",
+    "model_path": "/home/jenil/lma/sal/checkpoints/prowhistress_runs/prowhistress/seed_42/tinyStress_train/best_model",
+    "whisper_backbone": "openai/whisper-small.en",
+    "split": "test",
+    "max_utterances": 50,
+    "seed": 42,
+    "layers": "3,6,9,12",
+    "window_ms": 300,
+    "hop_ms": 300,
+    "test_size": 0.25,
+    "output_dir": "/home/jenil/lma/sal/analysis/prowhistress_prosody_probe_test_50_20261203_155056",
+    "device": "cuda",
+    "n_jobs": 4
+  },
+  "checkpoint_metadata": {
+    "layer_for_head": 9,
+    "d_ctx": 256,
+    "stress_encoder_layers": 3,
+    "stress_encoder_input_layer": 9,
+    "decoder_input_layer": 12
+  },
+  "python_torch_version": "2.5.1+cu124",
+  "device": "cuda",
+  "generated_at": "2026-12-03T15:53:17",
+  "windows": 573,
+  "processed_utterances": 50,
+  "skipped_utterances": 0
+}

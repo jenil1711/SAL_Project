@@ -1,0 +1,6 @@
+feature,label,auc_higher_is_emphasized,best_direction,directional_auc
+pitch_median_rel_st,Median F0 relative to utterance (semitones),0.6930866601752678,higher for emphasized,0.6930866601752678
+pitch_range_st,F0 p90-p10 range (semitones),0.6739694904251866,higher for emphasized,0.6739694904251866
+energy_mean_rel_db,Mean RMS energy relative to utterance (dB),0.6907497565725413,higher for emphasized,0.6907497565725413
+interval_duration_s,Onset-to-next-onset interval (s; duration proxy),0.7738396624472574,higher for emphasized,0.7738396624472574
+interval_duration_log_ratio,Log interval duration / utterance median,0.7696527101590392,higher for emphasized,0.7696527101590392
